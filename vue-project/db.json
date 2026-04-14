@@ -1,0 +1,14 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "Bienvenue sur Post-it App !",
+      "content": "Cette application a été construite avec Vue 3 et Pinia.\n\nFonctionnalités :\n- Création, édition, suppression\n- Couleurs personnalisables\n- Tags\n- Sauvegarde via API Fetch locale",
+      "color": "yellow",
+      "createdAt": "2026-04-14T10:00:00.000Z",
+      "updatedAt": "2026-04-14T10:00:00.000Z",
+      "isPinned": true,
+      "tags": ["bienvenue", "info"]
+    }
+  ]
+}

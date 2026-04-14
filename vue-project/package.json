@@ -8,6 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
+    "server": "json-server db.json --port 3000",
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
     "test:unit": "vitest",
@@ -43,6 +44,7 @@
     "eslint-plugin-vue": "~10.3.0",
     "jiti": "^2.4.2",
     "jsdom": "^26.1.0",
+    "json-server": "^1.0.0-beta.15",
     "npm-run-all2": "^8.0.4",
     "oxlint": "~1.8.0",
     "prettier": "3.6.2",
